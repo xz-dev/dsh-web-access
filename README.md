@@ -48,4 +48,4 @@ dsh plugin --profile tui add file:/absolute/path/dsh-web-access-0.2.0.tgz --igno
 
 ## License
 
-Upstream MIT, Copyright (c) 2025 Nico Bailon. See [LICENSE](LICENSE).
+Licensed under [AGPL-3.0-only](LICENSE). Code contributed before 160cf9c was released under the MIT License (see [LICENSE-MIT](LICENSE-MIT)); those notices are retained. Upstream MIT, Copyright (c) 2025 Nico Bailon; see [LICENSE-MIT](LICENSE-MIT).
